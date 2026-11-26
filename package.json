@@ -1,0 +1,18 @@
+{
+  "name": "neo-calculator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Neo Calculator Android app built with Capacitor",
+  "scripts": {
+    "build": "echo \"Web app is ready in www/\"",
+    "android:add": "npx cap add android",
+    "android:sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.1",
+    "@capacitor/core": "^6.2.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.1"
+  }
+}

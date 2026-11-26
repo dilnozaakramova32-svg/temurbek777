@@ -1,0 +1,6 @@
+{
+  "appId": "uz.neo.calculator",
+  "appName": "Neo Calculator",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
